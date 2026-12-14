@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victor Mouza — Desenvolvedor de software</title>
+<meta name="description" content="Portfólio de Victor Mouza: Musiquinhas, Legenda ao Vivo e outros projetos de software.">
+<meta property="og:title" content="Victor Mouza — Desenvolvedor de software">
+<meta property="og:description" content="Apps que tocam música, contam histórias e resolvem problemas reais.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0C0D10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<div class="page">
+
+<header class="wrap header">
+  <a href="#topo" class="logo">victor<span class="accent">.</span>mouza</a>
+  <div class="header-right">
+    <nav data-i18n-attr="aria-label:navLabel" aria-label="Principal" class="nav">
+      <a href="#projetos" data-i18n="navProjects">Projetos</a>
+      <a href="#sobre" data-i18n="navAbout">Sobre</a>
+      <a href="#contato" data-i18n="navContact">Contato</a>
+      <a href="https://github.com/OmagnetFirel">GitHub</a>
+    </nav>
+    <div class="lang" role="group" data-i18n-attr="aria-label:langLabel" aria-label="Idioma">
+      <button type="button" data-lang="pt" lang="pt-BR" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="topo" class="wrap hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="px ring-wrap" style="--px:-260px"><div class="ring spin"></div></div>
+    <div class="px ring-small" style="--px:-140px"></div>
+    <div class="px dot" style="--px:-380px"></div>
+    <div class="px staff" style="--px:-90px">
+      <svg viewBox="0 0 1200 80" preserveAspectRatio="none"><g stroke="#1E2026" stroke-width="1.5" fill="none"><path d="M0 8 C300 -8 600 24 1200 4"/><path d="M0 24 C300 8 600 40 1200 20"/><path d="M0 40 C300 24 600 56 1200 36"/><path d="M0 56 C300 40 600 72 1200 52"/><path d="M0 72 C300 56 600 88 1200 68"/></g></svg>
+    </div>
+  </div>
+  <div class="hero-main">
+    <div class="kicker in" data-i18n="kicker">// desenvolvedor de software</div>
+    <h1 class="in d1" data-i18n="headline">Victor Mouza constrói apps que tocam música, contam histórias e resolvem problemas reais.</h1>
+    <p class="lead in d2" data-i18n="intro">Estudante de Sistemas de Informação no CEFET/RJ. Trabalho do front ao nativo: TypeScript, Svelte e React na interface; Rust, Java e Python por baixo.</p>
+    <div class="buttons in d3">
+      <a href="#projetos" class="btn btn-accent" data-i18n="ctaProjects">Ver projetos</a>
+      <a href="#contato" class="btn btn-outline" data-i18n="ctaContact">Falar comigo</a>
+    </div>
+  </div>
+  <div class="status in d3">
+    <div><span data-i18n="statusNow">agora</span> → <b>Musiquinhas · Legenda ao Vivo</b></div>
+    <div><span data-i18n="statusThesis">tcc</span> → <b data-i18n="wip">em construção</b></div>
+    <div><span data-i18n="statusBase">base</span> → <b>Nova Friburgo, RJ</b></div>
+  </div>
+</section>
+
+<section id="projetos" class="wrap section">
+  <div class="section-head reveal">
+    <h2 data-i18n="featured">Projetos em destaque</h2>
+    <span class="mono muted">01 — 03</span>
+  </div>
+
+  <article class="card reveal">
+    <div class="card-body">
+      <div class="tags">
+        <span class="tag tag-accent">open source</span>
+        <span class="tag" data-i18n="desktopApp">app desktop</span>
+      </div>
+      <h3>Musiquinhas</h3>
+      <p data-i18n="musDesc">Abre uma partitura em PDF e toca em qualquer instrumento. Acompanha você enquanto pratica pelo microfone, mostra sua evolução e ensina teoria com lições interativas. Funciona 100% offline, sem telemetria.</p>
+      <ul class="features">
+        <li data-i18n="musF1">PDF para partitura com reconhecimento óptico (OMR)</li>
+        <li data-i18n="musF2">Modo Praticar com acompanhamento da partitura em tempo real</li>
+        <li data-i18n="musF3">Cifras, métricas de prática e lições de teoria</li>
+      </ul>
+      <div class="mono muted small">Rust · Tauri 2 · Svelte · TypeScript</div>
+      <div class="buttons">
+        <a href="https://github.com/OmagnetFirel/musiquinhas" class="btn btn-light" data-i18n="viewCode">Ver código</a>
+      </div>
+    </div>
+    <div class="card-art">
+      <svg viewBox="0 0 400 220" aria-hidden="true">
+        <g stroke="#3A3E46" stroke-width="1.5"><line x1="10" y1="60" x2="390" y2="60"/><line x1="10" y1="80" x2="390" y2="80"/><line x1="10" y1="100" x2="390" y2="100"/><line x1="10" y1="120" x2="390" y2="120"/><line x1="10" y1="140" x2="390" y2="140"/></g>
+        <g class="bob"><ellipse cx="70" cy="130" rx="11" ry="8" fill="#EDEEF0"/><line x1="80" y1="130" x2="80" y2="72" stroke="#EDEEF0" stroke-width="2.5"/></g>
+        <g class="bob" style="animation-delay:.3s"><ellipse cx="130" cy="110" rx="11" ry="8" fill="#EDEEF0"/><line x1="140" y1="110" x2="140" y2="52" stroke="#EDEEF0" stroke-width="2.5"/></g>
+        <g class="bob" style="animation-delay:.6s"><ellipse cx="190" cy="100" rx="11" ry="8" fill="#EDEEF0"/><line x1="200" y1="100" x2="200" y2="42" stroke="#EDEEF0" stroke-width="2.5"/></g>
+        <g class="bob" style="animation-delay:.9s"><ellipse cx="250" cy="90" rx="11" ry="8" fill="#C8F169"/><line x1="260" y1="90" x2="260" y2="32" stroke="#C8F169" stroke-width="2.5"/></g>
+        <g class="bob" style="animation-delay:1.2s"><ellipse cx="310" cy="120" rx="11" ry="8" fill="#EDEEF0"/><line x1="320" y1="120" x2="320" y2="62" stroke="#EDEEF0" stroke-width="2.5"/></g>
+        <rect class="sweep" x="236" y="20" width="28" height="160" rx="14" fill="#C8F169" opacity="0.16"/>
+        <g fill="#5B606A" font-family="JetBrains Mono, monospace" font-size="12"><text x="10" y="200" data-i18n="playing">tocando · compasso 12</text><text x="300" y="200">♩ = 96</text></g>
+      </svg>
+    </div>
+  </article>
+
+  <article class="card card-flip reveal">
+    <div class="card-art">
+      <svg viewBox="0 0 400 220" aria-hidden="true">
+        <rect x="40" y="16" width="320" height="180" rx="12" fill="#16181D" stroke="#2A2D34"/>
+        <g class="wave" fill="#3A3E46">
+          <rect x="70" y="70" width="8" height="40" rx="4" style="animation-delay:0s"/><rect x="86" y="70" width="8" height="40" rx="4" style="animation-delay:.15s"/><rect x="102" y="70" width="8" height="40" rx="4" style="animation-delay:.3s"/><rect x="118" y="70" width="8" height="40" rx="4" style="animation-delay:.45s"/><rect x="134" y="70" width="8" height="40" rx="4" style="animation-delay:.6s"/><rect x="150" y="70" width="8" height="40" rx="4" style="animation-delay:.75s"/><rect x="166" y="70" width="8" height="40" rx="4" style="animation-delay:.9s"/>
+        </g>
+        <circle class="pulse" cx="330" cy="40" r="6" fill="#FF4D4D"/>
+        <rect x="80" y="140" width="240" height="20" rx="4" fill="#000" opacity=".8"/>
+        <rect class="type1" x="90" y="146" width="220" height="8" rx="4" fill="#EDEEF0"/>
+        <rect x="120" y="166" width="160" height="18" rx="4" fill="#000" opacity=".8"/>
+        <rect class="type2" x="130" y="171" width="140" height="8" rx="4" fill="#C8F169"/>
+      </svg>
+    </div>
+    <div class="card-body">
+      <div class="tags">
+        <span class="tag tag-accent">open source</span>
+        <span class="tag" data-i18n="webApp">app web · IA local</span>
+      </div>
+      <h3>Legenda ao Vivo</h3>
+      <p data-i18n="capDesc">Legendas automáticas em tempo real para lives, aulas e eventos. O Whisper roda dentro do navegador, na placa de vídeo: o áudio nunca sai do computador e não custa nada. Tem janela de legenda para o OBS e exporta .srt.</p>
+      <ul class="features">
+        <li data-i18n="capF1">Whisper local via WebGPU, com WASM como reserva</li>
+        <li data-i18n="capF2">Detector de voz próprio e legenda provisória enquanto a pessoa fala</li>
+        <li data-i18n="capF3">Janela com chroma key para OBS, exportação SRT e TXT</li>
+      </ul>
+      <div class="mono muted small">Svelte 5 · TypeScript · transformers.js · Web Audio</div>
+      <div class="buttons">
+        <a href="https://omagnetfirel.github.io/legenda-ao-vivo/" class="btn btn-light" data-i18n="tryLive">Testar ao vivo</a>
+        <a href="https://github.com/OmagnetFirel/legenda-ao-vivo" class="btn btn-outline" data-i18n="viewCode">Ver código</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card reveal">
+    <div class="card-body">
+      <div class="tags">
+        <span class="tag tag-warn" data-i18n="wip">em construção</span>
+        <span class="tag" data-i18n="thesisTag">TCC · CEFET/RJ</span>
+      </div>
+      <h3 data-i18n="tccTitle">Vídeo interativo com narrativa ramificada</h3>
+      <p data-i18n="tccDesc">Meu trabalho de conclusão de curso: um sistema para criar, gerenciar e publicar vídeos em que o espectador escolhe o caminho da história. Estou construindo agora — em breve tem mais por aqui.</p>
+      <div class="mono muted small" data-i18n="tccStack">TypeScript · projeto final de Sistemas de Informação</div>
+    </div>
+    <div class="card-art">
+      <svg viewBox="0 0 400 220" aria-hidden="true">
+        <g stroke="#3A3E46" stroke-width="2" fill="none"><path d="M70 110 C130 110 130 170 190 170"/><path d="M230 50 C280 50 280 30 330 30"/><path d="M230 170 L330 170" stroke-dasharray="6 6"/></g>
+        <g stroke="#C8F169" stroke-width="2" fill="none"><path class="flow" d="M70 110 C130 110 130 50 190 50"/><path class="flow" d="M230 50 C280 50 280 90 330 90"/></g>
+        <rect x="20" y="90" width="50" height="40" rx="8" fill="#EDEEF0"/><polygon points="39,102 39,118 53,110" fill="#0C0D10"/>
+        <rect x="190" y="32" width="40" height="36" rx="8" fill="#C8F169"/>
+        <rect x="190" y="152" width="40" height="36" rx="8" fill="#2A2D34"/>
+        <rect x="330" y="14" width="40" height="32" rx="8" fill="#2A2D34"/><rect class="pulse" x="330" y="74" width="40" height="32" rx="8" fill="#C8F169"/>
+        <rect class="pulse" style="animation-delay:.9s" x="330" y="154" width="40" height="32" rx="8" fill="none" stroke="#3A3E46" stroke-dasharray="4 4"/>
+      </svg>
+    </div>
+  </article>
+</section>
+
+<section class="wrap section">
+  <div class="section-head reveal"><h2 class="h2-small" data-i18n="others">Outros projetos</h2></div>
+  <div class="grid">
+    <a class="mini reveal lift" href="https://github.com/OmagnetFirel/star-compiler">
+      <span class="mini-title">star-compiler</span>
+      <span class="muted" data-i18n="starDesc">Começo de um compilador em Java: o analisador léxico já transforma o código em tokens.</span>
+      <span class="mono muted small">Java</span>
+    </a>
+  </div>
+</section>
+
+<section id="sobre" class="wrap section about reveal">
+  <div class="about-title"><h2 class="h2-small" data-i18n="about">Sobre</h2></div>
+  <div class="about-body">
+    <p data-i18n="aboutText">Gosto de projetos que juntam código com coisas do dia a dia: música, vídeo, acessibilidade. Comecei pela web e hoje vou até apps nativos, áudio e IA rodando no navegador.</p>
+    <div class="chips">
+      <span>TypeScript</span><span>Rust</span><span>Svelte</span><span>React</span><span>Angular</span><span>Java · Spring</span><span>Python</span><span>Tauri</span>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="wrap contact-wrap">
+  <div class="contact reveal">
+    <h2 data-i18n="contactTitle">Bora construir algo juntos?</h2>
+    <div class="buttons">
+      <a href="https://github.com/OmagnetFirel" class="btn btn-dark">GitHub</a>
+      <a href="https://www.linkedin.com/in/victor-mouza/" class="btn btn-dark-outline">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap footer mono muted small">
+  <span>© 2026 Victor Mouza</span>
+  <span data-i18n="footer">feito à mão · hospedado no GitHub Pages</span>
+</footer>
+
+</div>
+</body>
+</html>
